@@ -1,0 +1,14 @@
+version: 2
+
+models:
+  - name: dim_customers
+    description: "Bank customers"
+    columns:
+      - name: customer_id
+        data_tests: [unique, not_null]
+
+  - name: fct_daily_txn
+    description: "Daily posted transactions per customer"
+    columns:
+      - name: customer_id
+        data_tests: [not_null]
